@@ -14,8 +14,8 @@
   "homepage": "https://tailwindcss.com",
   "scripts": {
     "lint": "tsc --noEmit",
-    "build": "tsup-node",
-    "dev": "pnpm run build -- --watch",
+    "build": "node init && tsup-node",
+    "dev": "node init && pnpm run build -- --watch",
     "test:ui": "playwright test"
   },
   "exports": {

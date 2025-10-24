@@ -12,8 +12,8 @@
   "homepage": "https://tailwindcss.com",
   "scripts": {
     "lint": "tsc --noEmit",
-    "build": "tsup-node --env.NODE_ENV production",
-    "dev": "tsup-node --env.NODE_ENV development --watch",
+    "build": "node init && tsup-node --env.NODE_ENV production",
+    "dev": "node init && tsup-node --env.NODE_ENV development --watch",
     "test:ui": "playwright test"
   },
   "exports": {

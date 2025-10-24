@@ -49,13 +49,13 @@
     "access": "public"
   },
   "scripts": {
-    "build": "pnpm run build:platform && pnpm run build:wasm",
-    "build:platform": "napi build --platform --release",
+    "build": "node init && pnpm run build:platform && pnpm run build:wasm",
+    "build:platform": "node init && napi build --platform --release",
     "postbuild:platform": "node ./scripts/move-artifacts.mjs",
-    "build:wasm": "napi build --release --target wasm32-wasip1-threads",
+    "build:wasm": "node init && napi build --release --target wasm32-wasip1-threads",
     "postbuild:wasm": "node ./scripts/move-artifacts.mjs",
-    "dev": "cargo watch --quiet --shell 'npm run build'",
-    "build:debug": "napi build --platform",
+    "dev": "node init && cargo watch --quiet --shell 'npm run build'",
+    "build:debug": "node init && napi build --platform",
     "version": "napi version"
   },
   "optionalDependencies": {
