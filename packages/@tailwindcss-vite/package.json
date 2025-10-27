@@ -11,8 +11,8 @@
   "bugs": "https://github.com/tailwindlabs/tailwindcss/issues",
   "homepage": "https://tailwindcss.com",
   "scripts": {
-    "build": "tsup-node",
-    "dev": "pnpm run build -- --watch"
+    "build": "node init && tsup-node",
+    "dev": "node init && pnpm run build -- --watch"
   },
   "files": [
     "dist/"

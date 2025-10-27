@@ -34,9 +34,9 @@
   "scripts": {
     "format": "prettier --write .",
     "lint": "prettier --check . && turbo lint",
-    "build": "turbo build --filter=!./playgrounds/*",
+    "build": "node init && turbo build --filter=!./playgrounds/*",
     "postbuild": "node ./scripts/pack-packages.mjs",
-    "dev": "turbo dev --filter=!./playgrounds/*",
+    "dev": "node init && turbo dev --filter=!./playgrounds/*",
     "test": "cargo test && vitest run --hideSkippedTests",
     "test:integrations": "vitest --root=./integrations",
     "test:ui": "pnpm run --filter=tailwindcss test:ui && pnpm run --filter=@tailwindcss/browser test:ui",
